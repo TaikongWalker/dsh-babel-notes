@@ -15,7 +15,7 @@ dsh plugin --profile demo add ./dsh-babel-notes
 dsh --profile demo
 ```
 
-从 npm 安装（0.1.0 已发布）：
+从 npm 安装（0.1.1 已发布）：
 
 ```sh
 dsh plugin --profile demo add dsh-babel-notes
