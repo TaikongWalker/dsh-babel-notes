@@ -2,8 +2,6 @@
 
 **发布页：** https://taikongwalker.github.io/dsh-babel-notes/
 
-> **项目导航**：[翻译工具链](https://taikongwalker.github.io/translation-toolkit/) · [DSH 插件](https://taikongwalker.github.io/dsh-babel-notes/)（本站）· [工作区归档](https://github.com/TaikongWalker/babel-translation-workspace)
-
 DeepSeek Harness（DSH）插件：把长篇翻译项目的脚手架、术语检查、LaTeX 元数据生成与进度查看打包成几个可直接调用的工具。
 
 本插件只包含**工具链与空白模板**，不附带任何受版权保护的原文或译文。
